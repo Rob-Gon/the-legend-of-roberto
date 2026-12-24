@@ -65,6 +65,13 @@ describe('journal: main quests', () => {
     expect(document.activeElement).toBe(selectedOption());
   });
 
+  it('links the published project', () => {
+    hub.handle({ type: 'item', id: 'matricular' });
+    const link = root.querySelector('.c-detail__link');
+    expect(link.getAttribute('href')).toBe('https://matricular.app');
+    expect(link.textContent).toBe('matricular.app');
+  });
+
   it('selects a clicked row', () => {
     expect(hub.handle({ type: 'item', id: 'crealia-it' })).toBe(true);
     expect(state.selection).toBe('crealia-it');

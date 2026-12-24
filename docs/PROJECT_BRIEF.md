@@ -467,7 +467,7 @@ resolution) go into the profile summary, not the grid.
 1. Find new projects related to AI and AI-driven automation. Includes process automation with n8n
    and video game development (LinkedIn, Nov 2026; confirmed).
 2. ~~Keep improving the skills I already have.~~ Replaced (Nov 2026, owner) by **Matricular**:
-   a timed web game (car number plates → words checked against an unofficial RAE API), link
+   a timed web game (car number plates → words checked against its own dictionary), link
    coming soon.
 
 **Completed (greyed):**
