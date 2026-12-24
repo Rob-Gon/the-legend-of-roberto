@@ -41,6 +41,10 @@ describe('quick mode helpers', () => {
 describe('renderQuickPage', () => {
   const es = render('es');
 
+  it('renders quest links', () => {
+    expect(es).toContain('<a href="https://matricular.app" target="_blank"');
+  });
+
   it('is a complete, language-tagged page with every section', () => {
     expect(es).toMatch(/^<!doctype html>\n<html lang="es">/);
     expect(es).toContain('<h1>Roberto Báez González</h1>');

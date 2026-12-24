@@ -6,10 +6,11 @@
       "kind": "goal",
       "status": "active",
       "title": "Proyectos con IA",
-      "summary": "Buscar nuevos proyectos relacionados con la {{IA}} y sus automatizaciones.",
+      "summary": "Desarrollo de nuevos proyectos que integran la {{inteligencia artificial}} para automatizar procesos y aportar valor real.",
       "details": [
-        "Automatización de procesos con {{n8n}}, back ends en PHP y Laravel e interfaces en React.",
-        "Desarrollo de {{videojuegos}}."
+        "Aplicaciones web con back end en {{PHP y Laravel}} e interfaces en {{React}}.",
+        "Desarrollo asistido por IA con herramientas como {{Claude Code}}.",
+        "Creación de {{videojuegos}}."
       ],
       "_source": "user+linkedin",
       "_review": true
@@ -20,8 +21,20 @@
       "status": "active",
       "title": "Matricular",
       "org": "Proyecto personal",
-      "summary": "Un juego web contrarreloj: te muestra matrículas de coches y tienes que formar palabras con ellas, validadas con una API no oficial de la {{RAE}}.",
-      "details": ["Varios niveles de dificultad.", "Enlace próximamente."],
+      "summary": "Juego web competitivo de palabras, publicado en producción: a partir de las tres consonantes de una {{matrícula}} española hay que formar el mayor número de palabras posible.",
+      "details": [
+        "Modos individuales contrarreloj e infinito, con clasificaciones y logros.",
+        "{{Multijugador en tiempo real}} para hasta 16 jugadores, con tres formatos de competición y potenciadores.",
+        "{{Diccionario propio}} construido a partir de RLA-ES y Wikcionario.",
+        "Desarrollado con {{Laravel}}, Alpine.js, Tailwind CSS, Laravel Reverb, MySQL y Redis, y desplegado con Laravel Forge en un VPS."
+      ],
+      "stack": ["laravel", "php", "javascript", "mysql", "laravel-reverb", "vite"],
+      "links": [
+        {
+          "href": "https://matricular.app",
+          "label": "matricular.app"
+        }
+      ],
       "_source": "user"
     },
     {

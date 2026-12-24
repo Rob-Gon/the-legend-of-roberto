@@ -36,7 +36,7 @@ function section(id, title, body) {
   return `<section aria-labelledby="${id}"><h2 id="${id}">${escape(title)}</h2>${body}</section>`;
 }
 
-function questEntry(quest, t, lang) {
+function questEntry(quest, t, lang, base) {
   const meta = [
     quest.org,
     quest.location,
@@ -47,6 +47,9 @@ function questEntry(quest, t, lang) {
     meta.length ? `<p class="meta">${meta.map(escape).join(' · ')}</p>` : '',
     `<p>${rich(quest.summary)}</p>`,
     list(quest.details ?? [], rich),
+    quest.links
+      ? `<p class="links">${quest.links.map((item) => link(item.href, item.label, base)).join(' · ')}</p>`
+      : '',
   ].join('');
 }
 
@@ -117,7 +120,7 @@ export function renderQuickPage(data, { lang, base, siteUrl, alternate, styles =
     section(
       'quick-experience',
       t('quick.experience'),
-      jobs.map((quest) => `<article>${questEntry(quest, t, lang)}</article>`).join(''),
+      jobs.map((quest) => `<article>${questEntry(quest, t, lang, base)}</article>`).join(''),
     ),
     section(
       'quick-projects',
@@ -138,12 +141,12 @@ export function renderQuickPage(data, { lang, base, siteUrl, alternate, styles =
     section(
       'quick-education',
       t('quick.education'),
-      learning.map((quest) => `<article>${questEntry(quest, t, lang)}</article>`).join(''),
+      learning.map((quest) => `<article>${questEntry(quest, t, lang, base)}</article>`).join(''),
     ),
     section(
       'quick-goals',
       t('quick.goals'),
-      goals.map((quest) => `<article>${questEntry(quest, t, lang)}</article>`).join(''),
+      goals.map((quest) => `<article>${questEntry(quest, t, lang, base)}</article>`).join(''),
     ),
     section(
       'quick-hobbies',

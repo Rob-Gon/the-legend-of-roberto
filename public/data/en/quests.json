@@ -6,10 +6,11 @@
       "kind": "goal",
       "status": "active",
       "title": "AI projects",
-      "summary": "Find new projects related to {{AI}} and AI-driven automation.",
+      "summary": "Building new projects that use {{artificial intelligence}} to automate processes and deliver real value.",
       "details": [
-        "Process automation with {{n8n}}, PHP and Laravel back ends and React interfaces.",
-        "{{Game development}}."
+        "Web applications with {{PHP and Laravel}} back ends and {{React}} interfaces.",
+        "AI-assisted development with tools such as {{Claude Code}}.",
+        "{{Game}} development."
       ],
       "_source": "user+linkedin",
       "_review": true
@@ -20,8 +21,20 @@
       "status": "active",
       "title": "Matricular",
       "org": "Personal project",
-      "summary": "A timed web game: it shows car number plates and you must form words from them, checked against an unofficial API of the {{RAE}} (Royal Spanish Academy) dictionary.",
-      "details": ["Several difficulty levels.", "Link coming soon."],
+      "summary": "A competitive web word game, live in production: take the three consonants of a Spanish {{license plate}} and form as many Spanish words as you can.",
+      "details": [
+        "Solo countdown and infinite modes, with rankings and achievements.",
+        "{{Real-time multiplayer}} for up to 16 players, with three competition formats and power-ups.",
+        "{{Own dictionary}} built from RLA-ES and the Spanish Wiktionary.",
+        "Built with {{Laravel}}, Alpine.js, Tailwind CSS, Laravel Reverb, MySQL and Redis, and deployed with Laravel Forge on a VPS."
+      ],
+      "stack": ["laravel", "php", "javascript", "mysql", "laravel-reverb", "vite"],
+      "links": [
+        {
+          "href": "https://matricular.app",
+          "label": "matricular.app"
+        }
+      ],
       "_source": "user"
     },
     {

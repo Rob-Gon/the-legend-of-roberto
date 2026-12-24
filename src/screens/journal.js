@@ -34,6 +34,7 @@ const TABS = {
     detail: (quest) => ({
       meta: { alert: quest.status === 'active', left: period(quest), right: quest.org },
       body: [quest.summary, ...(quest.details ?? []), stackLine(quest.stack)].filter(Boolean),
+      links: quest.links,
     }),
   },
   'side-quests': {
